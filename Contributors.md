@@ -433,6 +433,8 @@
 - Namu
 - [meenakshiruia](https://github.com/meenakshiruia)
 - [Joshua Luca](https://github.com/joshluca98)
+- [Hamida Fathi](https://github.com/Hamida-Fathi)
+
 - [RomaniukNatalia](https://github.com/RomaniukNatalia)
 - [Kelvin Yeboah](https://github.com/KelvCodes)
 - [Nicolas_Triana](https://github.com/nicolastriana88)
